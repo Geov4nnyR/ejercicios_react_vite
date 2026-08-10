@@ -1,4 +1,4 @@
-//Empleado el hook useState crear un acumulador de 5. Se debe visualizar el valor del acumular y dos botones 
+//Empleando el hook useState crear un acumulador de 5. Se debe visualizar el valor del acumular y dos botones 
 //(incrementar - disminuir)
 
 import { useState } from "react";
